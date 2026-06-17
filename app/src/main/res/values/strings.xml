@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">TODOV1</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="App_Name">Habbit Tracker</string>
+    <string name="App_name_in_splash">Habbit Tracker</string>
+    <string name="onboarding1_subtext">Start your journey toward self-improvement by building small, positive habits that create long-lasting change in your life.</string>
+    <string name="next">Next</string>
+    <string name="onboarding2_text">Easily record your daily habits, monitor your progress, and stay focused with clear insights that encourage personal growth</string>
+    <string name="onboarding3_text">Stay consistent every day, push yourself forward, and achieve meaningful goals that bring real success and confidence.</string>
+    <string name="start_strong">Start Strong</string>
+    <string name="show_up_today_even_if_it_s_five_minutes_small_consistent_reps_build_momentum_and_momentum_turns_intention_into_real_measurable_progress">Show up today, even if it\'s five minutes. Small, consistent reps build momentum, and momentum turns intention into real, measurable progress.</string>
+    <string name="dummy_button">Dummy Button</string>
+    <string name="dummy_content">DUMMY\nCONTENT</string>
+</resources>
